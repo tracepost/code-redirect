@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Redirect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Enter Code</h1>
+      <p class="subtitle">Type your access code below</p>
+      
+      <form id="codeForm">
+        <input 
+          type="text" 
+          id="codeInput" 
+          placeholder="Enter code here..." 
+          autocomplete="off"
+          autofocus
+          required
+        >
+        <button type="submit">Go</button>
+      </form>
+      
+      <p id="errorMsg" class="error hidden"></p>
+      
+      <div class="footer-link">
+        <a href="admin.html">Admin Panel</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

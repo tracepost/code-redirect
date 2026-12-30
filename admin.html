@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Code Redirect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card admin-card">
+      <div class="header-row">
+        <h1>Admin Panel</h1>
+        <a href="index.html" class="back-link">← Public Page</a>
+      </div>
+
+      <!-- Simple password protection -->
+      <div id="loginSection">
+        <p class="subtitle">Enter admin password to manage codes</p>
+        <form id="loginForm">
+          <input type="password" id="passwordInput" placeholder="Password" required>
+          <button type="submit">Unlock</button>
+        </form>
+        <p id="loginError" class="error hidden">Wrong password</p>
+        <p class="hint">Default password: <strong>admin123</strong> (change it in app.js)</p>
+      </div>
+
+      <div id="adminSection" class="hidden">
+        <h2>Add New Code</h2>
+        <form id="addForm" class="add-form">
+          <div class="form-row">
+            <input type="text" id="newCode" placeholder="Code (e.g. SUMMER25)" required>
+            <input type="url" id="newUrl" placeholder="https://example.com" required>
+          </div>
+          <button type="submit">Add Code</button>
+        </form>
+
+        <h2>Existing Codes</h2>
+        <div id="codesList" class="codes-list">
+          <!-- Codes will be rendered here -->
+        </div>
+
+        <div class="danger-zone">
+          <button id="clearAllBtn" class="danger-btn">Clear All Codes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
